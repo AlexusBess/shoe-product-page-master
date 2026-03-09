@@ -1,0 +1,152 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  text-decoration: none;
+}
+
+body {
+  height: 100vh;
+  background-color: #FFFFFF;
+  font-family: 'Outfit', sans-serif;
+  padding: 36px;
+  display: flex;
+  flex-direction: column;
+}
+
+img {
+  width: auto;
+  height: auto;
+  border-radius: 5px;
+  margin-right: 52px;
+}
+
+ul {
+  display: flex;
+}
+
+nav li {
+  list-style: none;
+  margin-right: 10px; 
+  margin-top: 36px;
+  margin-bottom: 40px;
+}
+
+nav a {
+  color: black;
+}
+
+.visited {
+  color: #394150;
+}
+
+.description h1 {
+  margin-bottom: 24px;
+  font-size: 32px;
+  font-weight: 600;
+}
+
+.description p {
+  margin-bottom: 40px;
+  font-size: 16px;
+  font-weight: 400;
+}
+
+.hightlights h2 {
+  margin-bottom: 12px;
+  font-size: 16px;
+  font-weight: 600px;
+}
+
+.hightlights ul {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 40px;
+  margin-left: 25px;
+}
+
+.choice {
+  background-color: #F3F4F6;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  border-radius: 5px;
+  height: 60px;
+  margin-bottom: 40px;
+}
+
+.choice p {
+  font-weight: 600;
+}
+
+.price, .size, .color {
+  margin: auto 0;
+}
+
+h3 {
+  font-size: 14;
+  font-weight: 300;
+}
+
+.add_to_card {
+  padding: 8 32;
+  background-color: #652CD1;
+  color: #FFFFFF;
+  font-size: 1rem;
+  font-weight: 600;
+  border: none;
+  border-radius: 5px;
+  padding: 8px 32px 8px 32px ;
+}
+
+.add_to_card:hover {
+  background-color: #4900cf;
+  cursor: pointer;
+}
+
+.button {
+    display: flex;
+    flex-direction: row;
+}
+
+.wishlist {
+  padding: 8px 32px 8px 32px;
+  display: flex;
+  justify-content: baseline;
+  border-radius: 5px;
+  border: 1px solid #D2D5DA;
+  background-color: white;
+  font-size: 1rem;
+  font-weight: 600;
+  margin-left: 20px;
+}
+
+.wishlist:hover {
+  cursor: pointer;
+}
+
+.wishlist img {
+  width: 20px;
+}
+
+@media (min-width: 1024px) {
+  body {
+    display: flex;
+    flex-direction: row;
+  }
+
+  .choice{
+    width: 50%;
+  }
+}
+
+@media (min-width: 1280px) {
+  body {
+    display: flex;
+    flex-direction: row;
+  }
+
+  .choice{
+    width: 50%;
+  }
+}

@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Shoe Product Page" />
+
+    <link
+      rel="icon"
+      href="resources/favicon.ico"
+      type="image/x-icon"
+      sizes="96x96"
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap" rel="stylesheet">
+
+    <link href="styles.css" rel="stylesheet" />
+
+    <title>Shoe Product Page | devChallenges.io</title>
+
+  </head>
+  <body>
+    <header>
+      <picture>
+        <source srcset="resources/shoe_image@2x.jpg" media="(min-width: 1024px)" type="image/jpg" />
+        <source srcset="resources/shoe_image@3x.jpg" media="(min-width: 1280px)" type="image/jpg" />
+        <img src="resources/shoe_image.jpg" type="image/jpg" alt="shoe image"/>
+      </picture>
+    </header>
+
+    <main>
+      <nav>
+        <ul>
+          <li><a href="#">Home</a></li>
+          <li><a href="#">Products</a></li>
+          <li><a href="index.html" class="visited">Sneakers</a></li>
+        </ul>
+      </nav>
+
+      <section class="description">
+        <h1>Nike Air Zoom Pegasus 38 for Running Men</h1>
+        <p>The Nike Air Zoom Pegasus 38 is a high-performance running shoe designed for speed and agility.
+          With its lightweight and responsive midsole, this shoe provides a smooth ride and excellent cushioning.
+            The Pegasus 38 features a full-length Zoom Air unit for added bounce and a more natural stride.
+            The upper is made of a breathable mesh material with a supportive Flyknit construction for a snug and comfortable fit.</p>
+      </section>
+
+      <section class="hightlights">
+        <h2>Hightlights:</h2>
+        <ul>
+          <li>Lightweight and Responsive Midsole.</li>
+          <li>Full-Length Zoom Air Unit.</li>
+          <li>Breathable Mesh Uppe.</li>
+        </ul>
+      </section>
+
+      <section class="choice">
+        <div class="color">
+          <h3>COLOR</h3>
+          <p>Black</p>
+        </div>
+
+        <div class="size">
+          <h3>Size</h3>
+          <p>42</p>
+        </div>
+
+        <div class="price">
+          <p>$59.00</p>
+        </div>
+      </section>
+
+      <section class="button">
+        <button class="add_to_card" type="button">Add To Card</button>
+        <button class="wishlist" type="button">
+          <img src="resources/heart.svg" rel="heart" />
+          Add To Wishlist</button>
+      </section>
+    </main>
+  </body>
+</html>
